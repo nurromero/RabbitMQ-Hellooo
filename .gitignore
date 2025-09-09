@@ -1,0 +1,22 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio folders
+.vs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Auto-generated
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# Other
+*.vsidx
